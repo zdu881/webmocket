@@ -1,0 +1,9 @@
+{
+  "name": "webmocket",
+  "version": "0.1.0",
+  "description": "WebSocket client for MoonBit with simple JSON messaging",
+  "sources": [
+    "simple_websocket.mbt",
+    "clean_simple_example.mbt"
+  ]
+}
